@@ -54,6 +54,7 @@ int main()
         // then increase frequency of that letter
     }
 
+    /*
     for (int i = 0; i < 26; i++)
     {
         // loop through all letters a to z
@@ -70,6 +71,17 @@ int main()
             // print letter and its frequency
         }
     }
+    */
 
+    // another way to print out.
+    for (char i = 'a'; i < 'z'; i++)
+    {
+        if (cnt[i - 'a'] > 0)
+        {
+            printf("%c : %d\n", i, cnt[i - 'a']);
+        }
+        
+    }
+    
     return 0;
 }
